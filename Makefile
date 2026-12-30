@@ -1,5 +1,5 @@
 ARCHS = arm64e
-TARGET = iphone:clang:latest:15.0
+TARGET = iphone:clang:16.5:15.0
 THEOS_PACKAGE_SCHEME = rootless
 THEOS_PACKAGE_ARCH = iphoneos-arm64
 

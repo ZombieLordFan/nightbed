@@ -1,4 +1,4 @@
-# j preferences rebuild (experimental)
+# ModernWallpaper preferences rebuild (experimental)
 
 This project is a *new preferences UI implementation*, not a conversion/decompilation of the original executable.
 
