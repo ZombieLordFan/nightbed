@@ -17,7 +17,7 @@ jobs:
           theos-src: https://github.com/theos/theos
           theos-sdks: https://github.com/theos/sdks
 
-           - name: Fix layout folders
+      - name: Fix layout folders
         run: |
           cp -R layout/var/jb/. layout/
           rm -rf layout/var
