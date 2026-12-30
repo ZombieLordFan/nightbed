@@ -34,3 +34,9 @@ jobs:
         run: |
           echo Add other actions to build,
           echo test, and deploy your project.
+      - name: Upload deb
+        uses: actions/upload-artifact@v4
+        with:
+          name: nightbed-deb
+          path: packages/*.deb
+          if-no-files-found: error
