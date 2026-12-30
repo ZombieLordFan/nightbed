@@ -1,6 +1,6 @@
 Package: com.yourepo.mrdihanrepo.modernwallpaperv3
 Name: ModernWallpaper v3 (arm64e preferences rebuild)
-Version: 0.2.4
+Version: 0.2.5
 Architecture: iphoneos-arm64
 Description: Rebuilt ModernWallpaper preferences bundle for Dopamine Rootless; preserves the original wallpaper engine.
 Maintainer: local-rebuild
