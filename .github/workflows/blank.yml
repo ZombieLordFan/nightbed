@@ -17,8 +17,11 @@ jobs:
           theos-src: https://github.com/theos/theos
           theos-sdks: https://github.com/theos/sdks
 
-      - name: Make helper executable
-        run: chmod 755 layout/var/jb/usr/libexec/modernwallpaper-helper
+           - name: Fix layout folders
+        run: |
+          cp -R layout/var/jb/. layout/
+          rm -rf layout/var
+          chmod 755 layout/usr/libexec/modernwallpaper-helper
 
       - name: Build package
         run: make clean package FINALPACKAGE=1
