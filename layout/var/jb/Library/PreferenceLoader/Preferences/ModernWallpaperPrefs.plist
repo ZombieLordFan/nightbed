@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>entry</key>
+	<dict>
+		<key>bundle</key>
+		<string>ModernWallpaperPrefs</string>
+
+		<!--
+		  IMPORTANT FOR ROOTLESS:
+		  Do not make PreferenceLoader guess "/Library/PreferenceBundles".
+		  ModernWallpaper is rootless-only and the real bundle lives here.
+		-->
+		<key>bundlePath</key>
+		<string>/var/jb/Library/PreferenceBundles/ModernWallpaperPrefs.bundle</string>
+
+		<key>cell</key>
+		<string>PSLinkCell</string>
+
+		<key>detail</key>
+		<string>MWPRootListController</string>
+
+		<key>isController</key>
+		<true/>
+
+		<key>label</key>
+		<string>ModernWallpaper</string>
+	</dict>
+</dict>
+</plist>
